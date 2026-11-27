@@ -22,7 +22,11 @@ l10n-france:
     zolfariot: https://github.com/zolfariot/l10n-france.git
   target: origin $ODOO_VERSION
   merges:
-    - origin $ODOO_VERSION
+    # Pinned to the 18.0 tip of the 2026-11-13 image: OCA merged its own
+    # l10n_fr_account_vat_return(_teledec) port on 2026-11-18, which conflicts
+    # with zolfariot PR 2. Back to "origin $ODOO_VERSION" once PR 2 is ported
+    # onto it, together with edi -> origin $ODOO_VERSION.
+    - origin a3d09dd909d5b783d2873f49e81339ed41fcbc21
     - origin refs/pull/682/head # SIRENE lookup
     - origin refs/pull/707/head # New FEC export
     - origin refs/pull/628/head # l10n_fr_account_oca: VAT return dependency

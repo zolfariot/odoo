@@ -186,6 +186,7 @@ maintenance:
   - maintenance_product
 l10n-france-zolfa:
   - l10n_fr_payroll
+  - l10n_fr_payroll_net_entreprises
   - account_payment_order_communication_label
   - account_payment_line_account
   - account_payment_order_recurring

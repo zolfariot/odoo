@@ -197,6 +197,8 @@ l10n-france-zolfa:
   - account_invoice_import_hosted_invoice
   - account_invoice_import_hosted_invoice_stripe
   - account_invoice_import_hosted_invoice_withorb
+  - account_invoice_import_hosted_invoice_download
+  - account_invoice_import_hosted_invoice_bolt
 purchase-workflow:
   - purchase_order_general_discount
   - purchase_fixed_discount

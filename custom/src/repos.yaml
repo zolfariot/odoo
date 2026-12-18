@@ -103,6 +103,11 @@ l10n-france-zolfa:
   merges:
     - origin main
     - origin refs/pull/2/head # x-factur product map helper
+    # Bolt Business import (hosted-invoice glue + Bolt provider). The branch
+    # is stacked on the payroll work that is not on main yet (monthly run
+    # from the payslip batch, DSN anomalies, tax-rate review, French
+    # translation), so that comes with it. Drop once merged into main.
+    - origin feat/bolt-import
   target: origin main
 
 

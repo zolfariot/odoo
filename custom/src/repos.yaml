@@ -25,7 +25,7 @@ l10n-france:
     # Pinned to the 18.0 tip of the 2026-11-13 image: OCA merged its own
     # l10n_fr_account_vat_return(_teledec) port on 2026-11-18, which conflicts
     # with zolfariot PR 2. Back to "origin $ODOO_VERSION" once PR 2 is ported
-    # onto it, together with edi -> origin $ODOO_VERSION.
+    # onto it.
     - origin a3d09dd909d5b783d2873f49e81339ed41fcbc21
     - origin refs/pull/682/head # SIRENE lookup
     - origin refs/pull/707/head # New FEC export
@@ -75,11 +75,9 @@ edi:
     depth: 100
   remotes:
     origin: https://github.com/OCA/edi.git
+  target: origin $ODOO_VERSION
   merges:
-    # account_invoice_import rewrite needed for akretion/fr_einvoicing; used as
-    # base instead of merging it onto $ODOO_VERSION (conflicts with upstream
-    # fixes). Back to "origin $ODOO_VERSION" once merged.
-    - origin refs/pull/1426/head
+    - origin $ODOO_VERSION
 community-data-files:
   defaults:
     depth: 100

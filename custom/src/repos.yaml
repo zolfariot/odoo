@@ -108,6 +108,10 @@ l10n-france-zolfa:
     # from the payslip batch, DSN anomalies, tax-rate review, French
     # translation), so that comes with it. Drop once merged into main.
     - origin feat/bolt-import
+    # Scaleway detailed bills (one line per project and category), stacked
+    # on the Bolt branch for the hosted-invoice glue. Drop once merged into
+    # main.
+    - origin feat/scaleway-import
   target: origin main
 
 

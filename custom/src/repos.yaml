@@ -116,6 +116,11 @@ l10n-france-zolfa:
     # organisms (one new module, branched from main). Drop once merged into
     # main.
     - origin feat/payroll-reconcile
+    # Fiches de paramétrage of the organismes complémentaires: one contract
+    # with dated rates instead of a new contract per fiche (l10n_fr_payroll
+    # 18.0.1.4.0, needs -u), stacked on the payroll work carried by the Bolt
+    # branch. Drop once merged into main.
+    - origin feat/ops-rate-versions
   target: origin main
 
 

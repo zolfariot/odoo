@@ -19,19 +19,10 @@ l10n-france:
     depth: 200
   remotes:
     origin: https://github.com/OCA/l10n-france.git
-    zolfariot: https://github.com/zolfariot/l10n-france.git
   target: origin $ODOO_VERSION
   merges:
-    # Pinned to the 18.0 tip of the 2026-11-13 image: OCA merged its own
-    # l10n_fr_account_vat_return(_teledec) port on 2026-11-18, which conflicts
-    # with zolfariot PR 2. Back to "origin $ODOO_VERSION" once PR 2 is ported
-    # onto it.
-    - origin a3d09dd909d5b783d2873f49e81339ed41fcbc21
-    - origin refs/pull/682/head # SIRENE lookup
+    - origin $ODOO_VERSION
     - origin refs/pull/707/head # New FEC export
-    - origin refs/pull/628/head # l10n_fr_account_oca: VAT return dependency
-    #- zolfariot refs/pull/1/head # New French VAT return
-    - zolfariot refs/pull/2/head # French VAT reporting
 account-reconcile:
   defaults:
     depth: 100
@@ -92,11 +83,9 @@ fr-einvoicing:
     depth: 100
   remotes:
     origin: https://github.com/akretion/fr-einvoicing.git
-    zolfariot: https://github.com/zolfariot/fr-einvoicing.git
   target: origin $ODOO_VERSION
   merges:
     - origin $ODOO_VERSION
-    - zolfariot refs/pull/1/head # l10n_fr_ereporting: Res company broken dep - #1
 l10n-france-zolfa:
   remotes:
     origin: git+ssh://git@github.com/zolfariot/l10n-france-zolfa.git
@@ -121,6 +110,11 @@ l10n-france-zolfa:
     # 18.0.1.4.0, needs -u), stacked on the payroll work carried by the Bolt
     # branch. Drop once merged into main.
     - origin feat/ops-rate-versions
+    # French VAT return: ZebraMed's changes on top of OCA's
+    # l10n_fr_account_vat_return, as a module of their own, and the one-off
+    # migration from our fork of it (branched from feat/bolt-import). Drop
+    # once merged into main.
+    - origin feat/vat-return-zebramed
   target: origin main
 
 

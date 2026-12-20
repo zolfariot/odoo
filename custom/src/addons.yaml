@@ -201,6 +201,7 @@ l10n-france-zolfa:
   - account_invoice_import_hosted_invoice_bolt
   - account_invoice_import_hosted_invoice_scaleway
   - l10n_fr_payroll_reconcile_oca
+  - l10n_fr_account_vat_return_zebramed
 purchase-workflow:
   - purchase_order_general_discount
   - purchase_fixed_discount

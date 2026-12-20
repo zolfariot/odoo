@@ -4,13 +4,13 @@ unidecode
 pyfrdas2
 dateparser
 regex
-pypdf>=3.1.0
+pypdf>=4.3.0
 pymupdf
 schwifty==2024.4.0
 python-jose
 weasyprint
 jinja2
-factur-x>=7.7
-pyfrctc>=0.12
+factur-x>=7.10
+pyfrctc>=0.27
 requests
 

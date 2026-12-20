@@ -112,6 +112,10 @@ l10n-france-zolfa:
     # on the Bolt branch for the hosted-invoice glue. Drop once merged into
     # main.
     - origin feat/scaleway-import
+    # Bank reconciliation proposals for the direct debits of the payroll
+    # organisms (one new module, branched from main). Drop once merged into
+    # main.
+    - origin feat/payroll-reconcile
   target: origin main
 
 

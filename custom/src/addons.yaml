@@ -200,6 +200,7 @@ l10n-france-zolfa:
   - account_invoice_import_hosted_invoice_download
   - account_invoice_import_hosted_invoice_bolt
   - account_invoice_import_hosted_invoice_scaleway
+  - l10n_fr_payroll_reconcile_oca
 purchase-workflow:
   - purchase_order_general_discount
   - purchase_fixed_discount

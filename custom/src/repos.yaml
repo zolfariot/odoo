@@ -110,6 +110,12 @@ l10n-france-zolfa:
     # 18.0.1.4.0, needs -u), stacked on the payroll work carried by the Bolt
     # branch. Drop once merged into main.
     - origin feat/ops-rate-versions
+    # Archived payslip PDFs: the bulletin is kept as issued when the payment
+    # order is generated and printing serves that copy; the months paid
+    # before get rebuilt or imported copies (l10n_fr_payroll 18.0.1.5.0,
+    # needs -u), stacked on feat/ops-rate-versions. Drop once merged into
+    # main.
+    - origin feat/payslip-archive
     # French VAT return: ZebraMed's changes on top of OCA's
     # l10n_fr_account_vat_return, as a module of their own, and the one-off
     # migration from our fork of it (branched from feat/bolt-import). Drop
